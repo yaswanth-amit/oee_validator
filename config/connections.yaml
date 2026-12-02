@@ -5,17 +5,17 @@
 
 sqlserver:
   driver: "ODBC Driver 17 for SQL Server"
-  server: 'AMIT-SERVER-QA'
-  database: TPM_PGSQL
+  server: localhost
+  database: TPM_01122026
   user: sa
   password_env: OEE_SQL_PASSWORD
   trust_server_certificate: true
   timeout_seconds: 300
 
 postgres:
-  host: 172.36.0.107
-  port: 5434
-  dbname: tpm_baseline_qa
+  host: localhost
+  port: 5433
+  dbname: tpm_migration
   user: postgres
   password_env: OEE_PG_PASSWORD
   timeout_seconds: 300
